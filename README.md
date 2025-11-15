@@ -114,7 +114,3 @@ This repository contains the complete UI/UX design mockups for the mobile applic
 These designs serve as the blueprint for the mobile app development. The actual implementation uses Jetpack Compose to bring these screens to life with native Android performance.
 
 To view the full design specifications and export assets, refer to the design files in the `/designs` directory.
-
-## License
-
-MIT License - See LICENSE file for details
